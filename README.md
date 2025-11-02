@@ -1,2 +1,6 @@
-# No-Drag-Arrow
-that mod remove the air drag from the arrow in minecraft to studying the projectile motion and physics in game
+                                                                           that mod remove the air drag
+                                                                            from the arrow or all of 
+                                                                           projectile in minecraft to
+                                                                            studing the projectile 
+                                                                            motion fo some entitys
+                                                                            so i hope you are good
